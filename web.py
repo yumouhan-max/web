@@ -1,5 +1,12 @@
 import streamlit as st
 
-st.title("My First Website")
+# ==============================
+# 1. Website configuration
+# ==============================
 
-st.write("Welcome to my website!")
+st.set_page_config(
+    page_title="Yumou Han | Personal Website",
+    page_icon="✦",
+    layout="wide",
+    initial_sidebar_state="collapsed"
+)
