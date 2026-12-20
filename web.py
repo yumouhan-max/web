@@ -67,9 +67,7 @@ home, research, publications, experience, cv = st.tabs([
 
 with home:
     st.title("I'm Yumou Han.")
-    st.subheader("Bioengineer, Researcher & Engineer")
-    st.write("PhD in Bioengineering")
-    st.write("Imperial College London")
+    st.subheader("Engineer & Researcher")
 
 with research:
     st.title("Research & Projects")
